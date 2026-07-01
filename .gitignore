@@ -1,0 +1,26 @@
+# Eclipse workspace
+.metadata/
+
+# Eclipse temporary files
+RemoteSystemsTempFiles/
+
+# Maven build output
+**/target/
+
+# Eclipse build output
+**/bin/
+
+# Eclipse project files
+**/.settings/
+**/.classpath
+**/.project
+
+# IDE files
+.idea/
+.vscode/
+
+# Java compiled files
+*.class
+
+# Log files
+*.log

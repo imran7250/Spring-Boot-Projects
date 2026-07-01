@@ -1,0 +1,30 @@
+# Conversion to YAML from Properties formar report
+# Warnings:
+# - The yaml file had comments which are lost in the refactoring!
+per:
+  info:
+    pid: 101
+    pname: imran
+    favColors:
+    - red
+    - green
+    - blue
+    studies:
+    - 10+2-MPC
+    - B.Tech-CSE
+    - M.Tech-IT
+    phoneNumbers:
+    - 9999999999
+    - 8888888888
+    - 7777777777
+    phone-numbers:
+    - 7777777777
+    idDetails:
+      aadharNo: 1122334455
+      panNo: GHZIP77088
+      voterId: '6384476584   '
+    jobinfo:
+      desg: CLERK
+      company: HCL
+    job-info:
+      deptNo: 6678
